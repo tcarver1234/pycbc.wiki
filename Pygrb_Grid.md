@@ -9,7 +9,7 @@ Most GRB observations do not have precise locations but instead of associated sp
 * Adapt/add functions which can accept an array of objects instead of a single set. 
 * Decide how best to structure the handling of these arrays
 * Store the details of the most significant location. 
-*Evaluate how much of this method is relevant for timeslides
+* Evaluate how much of this method is relevant for timeslides
 
 ### Status
 * Functions are separated into [multiinspiral.py](https://github.com/tcarver1234/pycbc/blob/timeslides/bin/multiinspiral.py)(eventually belonging in pycbc directory with other tools) 
